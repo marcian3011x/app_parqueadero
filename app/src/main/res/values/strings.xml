@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Parqueadero Mall</string>
+    <string name="mi_cuenta">Mi Cuenta</string>
+    <string name="reservar_ahora">Reservar Ahora</string>
+    <string name="hero_title">Estacionamiento Fácil y Seguro</string>
+    <string name="hero_subtitle">Reserva tu espacio con antelación y paga en línea sin complicaciones</string>
+    <string name="acciones_rapidas">Acciones Rápidas</string>
+    <string name="reservar">Reservar</string>
+    <string name="pagar_ticket">Pagar Ticket</string>
+    <string name="por_que_elegirnos">¿Por qué elegirnos?</string>
+    <string name="seguridad_247">Seguridad 24/7</string>
+    <string name="seguridad_desc">Cámaras y personal de seguridad</string>
+    <string name="rapido_facil">Rápido y Fácil</string>
+    <string name="rapido_desc">Sin filas ni demoras</string>
+    <string name="ubicacion_ideal">Ubicación Ideal</string>
+    <string name="ubicacion_desc">Cerca de las entradas</string>
+    <string name="soporte_247">Soporte 24/7</string>
+    <string name="soporte_desc">Atención al cliente</string>
+
+    <!-- Array para tipos de vehículo -->
+    <string-array name="tipos_vehiculo">
+        <item>Carro</item>
+        <item>Motocicleta</item>
+        <item>Camioneta/SUV</item>
+    </string-array>
+</resources>
